@@ -1,0 +1,73 @@
+/* Reset básico para evitar espaços indesejados */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    background-color: #1a1a1a;
+    color: #eeeeee;
+    line-height: 1.6;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* Container Principal (O Card) */
+.container-card {
+    background-color: #252525;
+    max-width: 800px; /* Responsivo: não passa disso, mas diminui se precisar */
+    width: 100%; 
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+header h1 {
+    text-align: center;
+    background-color: #cc0000; /* Vermelho combina mais com o Batman Absoluto */
+    padding: 20px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* Imagem */
+.imagem-box {
+    display: flex;
+    justify-content: center;
+    background-color: #000;
+}
+
+.imagem {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Área de Texto */
+.conteudo {
+    padding: 30px;
+}
+
+h2 {
+    color: #cc0000;
+    border-bottom: 2px solid #444;
+    margin: 20px 0 10px 0;
+    padding-bottom: 5px;
+}
+
+ul {
+    list-style-position: inside; /* Mantém os pontos dentro da área do card */
+    margin-bottom: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+.texto p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
